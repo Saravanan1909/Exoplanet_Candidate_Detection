@@ -1,0 +1,57 @@
+# ── Python ─────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+
+# ── Jupyter ────────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Raw Data (never commit large raw files) ────────────────────────────────────
+data/raw/
+data/external/
+
+# ── Processed Data (too large for git) ────────────────────────────────────────
+data/processed/*.npy
+data/processed/tess_lightcurves/
+
+# ── Model Weights ──────────────────────────────────────────────────────────────
+outputs/models/*.h5
+outputs/models/*.pt
+outputs/models/*.pkl
+outputs/models/*.keras
+
+# ── Reports & Figures ─────────────────────────────────────────────────────────
+outputs/reports/
+outputs/figures/
+
+# ── Environment & Secrets ──────────────────────────────────────────────────────
+.env
+.env.local
+*.key
+kaggle.json
+
+# ── IDE ────────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Testing ────────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
